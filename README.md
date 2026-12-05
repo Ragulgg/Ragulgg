@@ -1,18 +1,110 @@
+<div align="center">
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Ragulgg&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Ragulgg&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Ragulgg&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · ragulgg</sub></p>
+<h1>RAGUL.J</h1>
+<h2>Backend or systems engineer</h2>
+<p>I BECOME A FULL STACK DEVELOPER|| UI/UX DESIGNER||</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in THANJAVUR</sub></p>
+<p><a href="https://github.com/ragulgg">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/163641003?u=59fad509f52549c60de0df09380550884ea5217c&amp;v=4" width="180" alt="RAGUL.J GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Ragulgg&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<h2>What teams can evaluate quickly</h2>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Backend or systems engineer · Python</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>3 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>9 contributions · 3 active days</p></td>
+</tr>
+</table>
 
----
-[![](https://komarev.com/ghpvc/?username=Ragulgg&icon=0&color=0)](https://visitcount.itsvg.in)
+<p><sub>I BECOME A FULL STACK DEVELOPER|| UI/UX DESIGNER||</sub></p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>3</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>9</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>1</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
+
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ragulgg"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=ragulgg&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F163641003%3Fu%3D59fad509f52549c60de0df09380550884ea5217c%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=ragulgg&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F163641003%3Fu%3D59fad509f52549c60de0df09380550884ea5217c%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="RAGUL.J GitHub proof metrics" />
+</picture></a>
+</p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=ragulgg&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F163641003%3Fu%3D59fad509f52549c60de0df09380550884ea5217c%26v%3D4&repos=ragulgg%2FRagulgg%2Cragulgg%2FAI-GENERATED-SYNTHETIC-IMAGE-DETECTION-Using-Deep-Learning-Algorithm-ELA-CNN-%2Cragulgg%2FCybernaut-projects&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=ragulgg&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F163641003%3Fu%3D59fad509f52549c60de0df09380550884ea5217c%26v%3D4&repos=ragulgg%2FRagulgg%2Cragulgg%2FAI-GENERATED-SYNTHETIC-IMAGE-DETECTION-Using-Deep-Learning-Algorithm-ELA-CNN-%2Cragulgg%2FCybernaut-projects&v=recruiter-projects-1&mode=dark" width="100%" alt="RAGUL.J selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/Ragulgg/Ragulgg">Ragulgg</a></h3>
+<p>A selected public project.</p>
+<p><sub>⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/Ragulgg/Ragulgg">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/Ragulgg/AI-GENERATED-SYNTHETIC-IMAGE-DETECTION-Using-Deep-Learning-Algorithm-ELA-CNN-">AI-GENERATED-SYNTHETIC-IMAGE-DETECTION-Using-Deep-Learning-Algorithm-ELA-CNN-</a></h3><p>Developed an AI-based image forgery detection system using ELA and CNN, achieving accurate classification of real vs synthetic images for digital fore</p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Ragulgg/Cybernaut-projects">Cybernaut-projects</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=ragulgg&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F163641003%3Fu%3D59fad509f52549c60de0df09380550884ea5217c%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=ragulgg&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F163641003%3Fu%3D59fad509f52549c60de0df09380550884ea5217c%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="RAGUL.J technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="100%" align="center"><strong>Python</strong><br /><sub>100% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=ragulgg&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F163641003%3Fu%3D59fad509f52549c60de0df09380550884ea5217c%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=ragulgg&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F163641003%3Fu%3D59fad509f52549c60de0df09380550884ea5217c%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="RAGUL.J contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/ragulgg">GitHub</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>RAGUL.J · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ragulgg">GitSkins</a></sub></p>
